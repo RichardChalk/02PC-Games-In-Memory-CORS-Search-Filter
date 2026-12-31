@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>PC-spel | CRUD</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <h1>PC-spel</h1>
+      <form>
+        <label
+          >Titel
+          <input id="title" maxlength="100" required />
+        </label>
+        <label
+          >Kategori
+          <select id="category" required>
+            <option value="">Välj kategori</option>
+          </select>
+        </label>
+        <button id="save">Lägg till</button>
+        <button id="cancel" type="button" hidden>Avbryt</button>
+      </form>
+      <p id="status" role="status"></p>
+      <!-- Filter och Sökfält -->
+      <form id="filterForm">
+        <label for="filterTitle">Filtrera på speltitel</label>
+        <input type="search" id="filterTitle" />
+        <button type="submit">Sök</button>
+        <button type="button" id="clearFilter">Rensa</button>
+      </form>
+      <p id="count" role="status"></p>
+
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th scope="col" aria-sort="none">
+              <button type="button" id="sortTitle">Titel ↕</button>
+            </th>
+            <th>Kategori</th>
+            <th>Åtgärder</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </main>
+  </body>
+</html>

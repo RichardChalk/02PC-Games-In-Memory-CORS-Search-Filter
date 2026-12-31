@@ -1,0 +1,16 @@
+body {
+  max-width: 760px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  font: 1rem Aptos, Arial, sans-serif;
+  color: #1E3A5F;
+}
+form { display: flex; flex-wrap: wrap; gap: 12px; align-items: end; }
+input, select, button { font: inherit; padding: 6px; }
+input, select { display: block; margin-top: 4px; }
+button { cursor: pointer; }
+#save { background: #1E3A5F; color: white; border: 1px solid #1E3A5F; }
+#status { color: #B45309; min-height: 1.2em; }
+table { width: 100%; border-collapse: collapse; text-align: left; }
+th, td { padding: 7px 4px; border-bottom: 1px solid #ddd; overflow-wrap: anywhere; }
+td button { margin: 2px; }
